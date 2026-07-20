@@ -1,0 +1,50 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 3,
+            "passed": 0,
+            "failed": 3,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784524703.3147318,
+            "stop": 1784524703.3795226
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_criterion_1_total_requests",
+                "status": "failed",
+                "duration": 0.0005790309999156307,
+                "start": 1784524703.3357296,
+                "stop": 1784524703.3589728,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "@pytest.fixture(scope=\"module\")\n    def report():\n        \"\"\"Loads /app/report.json, the artifact instruction.md tells the agent to write.\"\"\"\n>       assert REPORT_PATH.exists(), \"no report.json found at /app/report.json\"\nE       AssertionError: no report.json found at /app/report.json\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\n/tests/test_outputs.py:34: AssertionError"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_2_unique_ips",
+                "status": "failed",
+                "duration": 0.0003453350000199862,
+                "start": 1784524703.3604739,
+                "stop": 1784524703.3692923,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "@pytest.fixture(scope=\"module\")\n    def report():\n        \"\"\"Loads /app/report.json, the artifact instruction.md tells the agent to write.\"\"\"\n>       assert REPORT_PATH.exists(), \"no report.json found at /app/report.json\"\nE       AssertionError: no report.json found at /app/report.json\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\n/tests/test_outputs.py:34: AssertionError"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_3_top_path",
+                "status": "failed",
+                "duration": 0.0003723710001395375,
+                "start": 1784524703.3703432,
+                "stop": 1784524703.3793433,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "@pytest.fixture(scope=\"module\")\n    def report():\n        \"\"\"Loads /app/report.json, the artifact instruction.md tells the agent to write.\"\"\"\n>       assert REPORT_PATH.exists(), \"no report.json found at /app/report.json\"\nE       AssertionError: no report.json found at /app/report.json\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/report.json').exists\n\n/tests/test_outputs.py:34: AssertionError"
+            }
+        ]
+    }
+}
